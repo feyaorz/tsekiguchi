@@ -1,0 +1,420 @@
+﻿
+<!DOCTYPE <html>
+<html lang="ja">
+<head>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-109681543-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-109681543-1');
+</script>
+
+	<link rel="shortcut icon" href="pictures/favicon16.ico">
+	<link rel="shortcut icon" href="pictures/favicon32.ico">
+	<link rel="shortcut icon" href="pictures/favicon48.ico">
+	<link rel="shortcut icon" href="pictures/favicon64.ico">
+	<link rel="shortcut icon" href="pictures/favicon128.ico">
+	<meta charset="UTF-8">
+	<title>ワイヤレス情報通信研究室</title>
+	<meta name="viewport" content="width=device-width">
+	<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
+	<link rel="stylesheet" href="style.css">
+	
+	<script src="http://code.jquery.com/jquery-1.11.1.min.js"></script>
+	<script>
+	$(function(){
+		$("#menubtn").click(function(){
+			$("#menu").slideToggle();
+		});
+	});
+	</script>
+
+	<!-- ホームのスライドショーを動かすためのリンク -->
+	<link rel="stylesheet" href="slick-1.6.0/slick/slick.css">
+	<link rel="stylesheet" href="slick-1.6.0/slick/slick-theme.css">
+	<script src="slick-1.6.0/slick/slick.min.js"></script>
+	<script>
+	$(function(){
+		$(".slider").slick({
+  	
+  	/* 自動再生。trueで自動再生される。*/
+  		autoplay: true,
+  	
+  	/* 自動再生で切り替えをする時間*/
+  		autoplaySpeed: 3000,
+	
+		});
+	});
+	</script>
+	
+	<!-- スムーズスクロール部分の記述 -->
+	<script>
+	$(function(){
+   	  // #で始まるアンカーをクリックした場合に処理
+   	$('a[href^=#]').click(function() {
+      // スクロールの速度
+      var speed = 400; // ミリ秒
+      // アンカーの値取得
+      var href= $(this).attr("href");
+      // 移動先を取得
+      var target = $(href == "#" || href == "" ? 'html' : href);
+      // 移動先を数値で取得
+      var position = target.offset().top -10;
+      // スムーススクロール
+      $('body,html').animate({scrollTop:position}, speed, 'swing');
+      return false;
+   			});
+		});
+	</script>
+
+</head>
+
+<body>
+
+<div class="boxA">
+<!--boxA-innerはwidthが1190pxを超えたときにMENUの広がりを抑える-->
+<div class="boxA-inner">
+	<div class="box1">
+	<div class="box1-1">
+	<div class="site">
+	<h1><a href="index.html"><img src="photo.JPG" alt="関口徹也" width="120" height="120"></a></h1>
+	</div>
+	</div>
+	<div class="box1-2">
+	<div class="site">
+	<h2>関口技術研究事務所</h2>
+	<h1>関口 徹也</h1><br>
+	</div>
+	</div>
+	</div>
+	<div class="box2">
+	<button type="button" id="menubtn">
+	<i class="fa fa-bars"></i><span>MENU</span>
+	</button>
+	<nav class="menu" id="menu">
+	<ul>
+	<div class="box2-1">
+	<li><a href="#1"> ホーム</a></li>
+	<li><a href="#2"> 研究トピック</a></li>
+	<li><a href="#3"> 職歴</a></li>
+	<li><a href="#4"> 学歴</a></li>
+	<li><a href="#5"> 受賞歴</a></li>
+	</div>
+
+	<div class="box2-2">
+	<li><a href="#6"> 広報</a></li>
+	<li><a href="#7"> 教育</a></li>
+	<li><a href="#8"> 研究業績</a></li>
+	<li><a href="en/index.html"> English</a></li>
+	</div>
+	</ul>
+	</nav>
+	</div>
+</div>
+</div>
+
+<div class="box7">
+	<div class="box7-1">
+	<article class="kiji">
+
+	<h1><a id="3">職歴</a></h1>
+
+	<h2><a id="1"><i class="fa fa-check-square-o"></i>代表</a></h2>
+	<div>2022年9月-現在<br>
+	<a href=""><strong><font color=#008c9e>関口技術研究事務所</font></strong></a>
+	</div>
+
+	<h2><a id="1"><i class="fa fa-check-square-o"></i>システムエンジニア</a></h2>
+	<div>2022年4月-2022年8月<br>
+	<a href=""><strong><font color=#008c9e>Kilby Labs, Texas Instruments</font></strong></a>
+	</div>
+
+	<h2><a id="1"><i class="fa fa-check-square-o"></i>非常勤講師</a></h2>
+	<div>2019年4月-2022年3月<br>
+	<a href="https://eng.hgu.jp/"><strong><font color=#008c9e>北海学園大学 工学部</font></strong></a>
+	</div>
+
+	<h2><a id="1"><i class="fa fa-check-square-o"></i>リサーチ・アシスタント</a></h2>
+	<div>2019年4月-2022年3月<br>
+	<a href="https://www.ist.hokudai.ac.jp/div/ccb/"><strong><font color=#008c9e>Global Station for Big Data and Cybersecurity</font></strong></a>
+	</div>
+	<div>2019年4月-2022年3月<br>
+	北海道大学 大学院情報科学院 情報科学専攻<br>
+	<a href="http://wtemc.ist.hokudai.ac.jp/"><strong><font color=#008c9e>ワイヤレス情報通信研究室</font></strong></a>
+	</div>
+	<div>2017年4月-2019年3月<br>
+	北海道大学 大学院情報科学研究科 メディアネットワーク専攻<br>
+	<a href="http://wtemc.ist.hokudai.ac.jp/"><strong><font color=#008c9e>ワイヤレス情報通信研究室</font></strong></a><br>
+	</div><br>
+	
+	<h1><a id="4">学歴</a></h1>
+	<h2><a id="1"><i class="fa fa-check-square-o"></i>博士（工学）</a></h2>
+	<p>2019年4月-2022年3月<br>
+		北海道大学 大学院情報科学院 情報科学専攻<br>
+		大規模FDTD解析を用いた4.4GHz帯WAICシステムのための電波伝搬特性推定に関する研究に従事<br>
+		指導教員：山本 学 准教授
+	</p>
+
+	<h2><a id="1"><i class="fa fa-check-square-o"></i>修士（情報科学）</a></h2>
+	<p>2017年4月-2019年3月<br>
+		北海道大学 大学院情報科学研究科 メディアネットワーク専攻<br>
+		修士論文：「大規模FDTD解析を用いた4.4GHz帯WAICシステムのための機外漏えい電波の伝搬特性推定」<br>
+		指導教員：山本 学 准教授
+	</p>
+
+	<h2><a id="1"><i class="fa fa-check-square-o"></i>学士（工学）</a></h2>
+	<p>2015年4月-2017年3月<br>
+		旭川工業高等専門学校 専攻科 生産システム工学専攻<br>
+		卒業論文：「メタヒューリスティクスを用いた電磁波推定に関する研究」<br>
+		指導教員：大島 功三 教授
+	</p><br>
+
+	<h1><a id="5">受賞歴</a></h1>
+	<a href="http://ewh.ieee.org/r10/tokyo/aps/jp/index.php?2019yea-spa-happyo"><strong><font color=#008c9e>IEEE Antennas and Propagation Society Tokyo Chapter IEEE AP-S Japan Student Award</font></strong></a>
+	<p>2019年12月</p>
+
+	<a href="https://www.ist.hokudai.ac.jp/news/n1904.html"><strong><font color=#008c9e>北海道大学 大学院情報科学研究科 研究科長賞</font></strong></a>
+	<p>2019年3月</p>
+
+	<a href="https://www.jasso.go.jp/shogakukin/taiyochu/gyosekimenjyo/index.html"><strong><font color=#008c9e>特に優れた業績による奨学金返還免除（全額）</font></strong></a>
+	<p>2019年3月</p>
+
+	<a href="https:////www.ieice.org/hokkaido/shibukai2018/"><strong><font color=#008c9e>平成30年度電気・情報関係学会北海道支部連合大会 若手優秀論文発表賞</font></strong></a>
+	<p>2018年11月</p>
+
+	<a href="https://www.ieice.org/~wpt/award/award_2018.html"><strong><font color=#008c9e>2018 Asian Wireless Power Transfer Workshop Student Award</font></strong></a>
+	<p>2018年11月</p><br>
+
+	<h1><a id="6">広報</a></h1>
+	<div>高専（本科・専攻科）と大学院での研究生活について<br>
+		月刊北海道経済（2019年3月号）：
+		<a href="http://h-keizai.com/"><strong><font color=#008c9e>旭川にあるもうひとつの「大学」高専”専攻科”から大学院への道</font></strong></a>
+		（2019年2月16日）
+	</div>
+
+	<div>情報科学研究科在学生の日常について<br>
+		学生コラム「ISTラウンジ」：
+		<a href="https://www.ist.hokudai.ac.jp/lounge/lng48.html"><strong><font color=#008c9e>次世代航空機用ワイヤレスセンサネットワークの技術開発と安全性評価</font></strong></a>
+		（2017年11月7日）
+	</div><br>
+
+	<h1><a id="7">教育</a></h1>
+	<p>北海学園大学 工学部 電子情報工学科<br>
+		計算機実習Ⅱ（2021年度, 2020年度）<br>
+		計算機実習Ⅲ（2021年度, 2020年度, 2019年度）
+	</p>
+
+	<p>北海道大学 工学部 情報エレクトロニクス学科<br>
+		情報エレクトロニクス演習（2018年度, 2017年度）<br>
+	</p><br>
+
+	</article>
+	</div>
+
+	<div class="box7-2">
+	<article class="kiji">
+	<h1><a id="8">研究業績</a></h1>
+	
+	<h2><a id="1"><i class="fa fa-check-square-o"></i>査読有りジャーナル論文</a></h2>
+	<time datatime="num">3.</time>
+	<div class="text">Tetsuya Sekiguchi, Takashi Hikage, Manabu Yamamoto, Toshio Nojima, Shunichi Futatsumori, Kazuyuki Morioka, Akiko Kohmura, and Naruto Yonemoto:<br>
+	”<a href="https://www.jstage.jst.go.jp/article/comex/8/5/8_2018XBL0165/_article"><strong><font color=#008c9e>Numerical Estimation of Propagation Path Loss for Wireless Link Design of WAIC Systems Installed on outside Aircraft Cabin Based on Large-Scale FDTD Simulation</font></strong></a>”,<br>
+	IEICE Communication Express (ComEX), Vol. 8, Iss. 5, pp.129-134, May 2019.
+	</div>
+
+	<time datatime="num">2.</time>
+	<div class="text">関口 徹也, 日景 隆, 山本 学, 野島 俊雄, 二ッ森 俊一, 河村 暁子, 米本 成人:<br>
+	”<a href="https://search.ieice.org/bin/summary.php?id=j102-b_2_72&category=B&lang=J&year=2019&abst="><strong><font color=#008c9e>大規模FDTD解析を用いた4.4GHz帯WAICシステムのための機外観測面における伝搬特性推定</font></strong></a>”,<br>
+	電子情報通信学会論文誌 B, Vol.J102-B, No. 2, pp. 72-79, Feb. 2019.
+	</div>
+
+	<time datatime="num">1.</time>
+	<div class="text">Shunichi Futatsumori, Kazuyuki Morioka, Akiko Kohmura, Naruto Yonemoto, Takashi Hikage, Tetsuya Sekiguchi, Manabu Yamamoto, Toshio Nojima:<br>
+	”<a href="https://ieeexplore.ieee.org/document/8364141"><strong><font color=#008c9e>Analysis of Radar Altimeter Interference due to Wireless Avionics Intra-Communication Systems by using Large-Scale FDTD Method - Investigation on Airbus A320 Class Passenger Aircraft</font></strong></a>”,<br>
+	Applied Computational Electromagnetics Society Journal (ACES), Vol. 34, No. 2, pp. 365-368, Feb. 2019.
+	</div>
+	<br>
+
+	<h2><a id="1"><i class="fa fa-check-square-o"></i>査読有り国際会議・ワークショップ論文</a></h2>
+	<time datatime="num">10.</time>
+	<div class="text">Tetsuya Sekiguchi, Takashi Hikage, Manabu Yamamoto, Toshio Nojima, Syunichi Futatsumori, Akiko Kohmura, and Naruto Yonemoto:<br>
+	”A Large Scale FDTD Analysis of Cross Polarization Characteristics for Wireless Link Design of 4.4 GHz-band WAIC Systems inside and outside Aircraft Cabin",<br>
+	2019 IEEE AP-S Symposium on Antennas and Propagation and URSI CNC/USNC Joint Meeting (<strong><font color=#c2005a>AP-S/URSI 2019</font></strong>), TH-A1.2P.7, Jul. 2019.
+	</div>
+
+	<time datatime="num">9.</time>
+	<div class="text">Shunichi Futatsumori, Norihiko Miyazaki, Tetsuya Sekiguchi, Takashi Hikage:<br>
+	"Measurement of Radiation Power from an Aircraft FMCW Radar Altimeter for Investigating Spectrum-Sharing Conditions with Wireless Avionics Intra-Communication Systems",<br>
+	2019 IEEE AP-S Symposium on Antennas and Propagation and URSI CNC/USNC Joint Meeting (<strong><font color=#c2005a>AP-S/URSI 2019</font></strong>), WE-UE.1P.2, Jul. 2019. 
+	</div>
+
+	<time datatime="num">8.</time>
+	<div class="text">Shunichi Futatsumori, Kazuyuki Morioka, Tetsuya Sekiguchi, Takashi Hikage, Manabu Yamamoto, Toshio Nojima:<br>
+	"Point Source Transmitting Power Estimation of Wireless Avionics Intra-Communication Systems Using the Large-Scale FDTD Method",<br>
+	2019 International Applied Computational Electromagnetics Society Symposium (ACES 2019), pp. 1-2, Apr. 2019.
+	</div>
+
+	<time datatime="num">7.</time>
+	<div class="text">Shunichi Futatsumori, Norihiko Miyazaki, Tetsuya Sekiguchi, Takashi Hikage, Toshio Nojima:<br>
+	"Evaluation of Aircraft Electromagnetic Field Propagation Characteristics at 4 GHz Wireless Avionics Intra-Communication Band -Numerical Analysis Based on Airbus A320-200 model and Field Measurement Using Beechcraft B300 aircraft-",<br>
+	Proc. of the International Conference on Space, Aeronautical and Navigational Electronics 2018 (ICSANE 2018), vol. 118, no. 287, SANE2018-83, pp. 137-140, Nov. 2018.
+	</div>
+
+	<time datatime="num">6.</time>
+	<div class="text">Tetsuya Sekiguchi, Masakazu Yamagishi, Takashi Hikage, Keita Sakakibara, Toshio Nojima:<br>
+	”<a href="pdf/AWPT2018.pdf"><strong><font color=#008c9e>Numerical Estimation of Indoor Propagation Characteristics for Microwave Wireless Power Transfer</font></strong></a>”,<br>
+	2018 Asian Wireless Power Transfer Workshop (AWPT 2018), SA-5-O1, Nov. 2018.<br>
+	<strong><font color=#c2005a>2018 Asian Wireless Power Transfer Workshop Student Award (First author)</font></strong>
+	</div>
+
+	<time datatime="num">5.</time>
+	<div class="text">Tetsuya Sekiguchi, Takashi Hikage, Manabu Yamamoto, Toshio Nojima, Syunichi Futatsumori, Akiko Kohmura, and Naruto Yonemoto:<br>
+	”<a href="pdf/APS-URSI2018.pdf"><strong><font color=#008c9e>A Large Scale FDTD Analysis of Propagation Characteristics for Wireless Link Design of 4.4 GHz-band WAIC Installed on Passenger Aircraft</font></strong></a>”,<br>
+	2018 IEEE AP-S Symposium on Antennas and Propagation and URSI CNC/USNC Joint Meeting (<strong><font color=#c2005a>AP-S/URSI 2018</font></strong>), FR-UB.5P.4, Jul. 2018.
+	</div>
+
+	<time datatime="num">4.</time>
+	<div class="text">Shunichi Futatsumori, Kazuyuki Morioka, Akiko Kohmura, Naruto Yonemoto, Takashi Hikage, Tetsuya Sekiguchi, Manabu Yamamoto, Toshio Nojima:<br>
+	"Analysis of radar altimeter interference due to wireless avionics intra-communication systems by using large-scale FDTD method - Investigation on Airbus A320 class passenger aircraft",<br>
+	2018 International Applied Computational Electromagnetics Society Symposium (ACES 2018), pp. 1-2, Mar. 2018.
+	</div>
+
+	<time datatime="num">3.</time>
+	<div class="text">Keita Sakakibara, Tetsuya Sekiguchi, and Takashi Hikage:<br>
+	"Development of 28 GHz band exposure equipment for studies on thermal perception thresholds of biological effects exposed to millimeter-wave at 5th generation wireless systems candidate frequency band",<br>
+	BioEM 2018, PB-58, pp.646-648, Jun. 2018.
+	</div>
+
+	<time datatime="num">2.</time>
+	<div class="text">Tetsuya Sekiguchi, Takashi Hikage, Toshio Nojima:<br>
+	"Numerical Simulations of Implantable Cardiac Pacemaker EMI Triggered by 85 kHz-band Wireless Power Transfer System",<br>
+	2017 Asian Wireless Power Transfer Workshop (AWPT 2017), D2-S3-05, Dec. 2017.
+	</div>
+
+	<time datatime="num">1.</time>
+	<div class="text">Tetsuya Sekiguchi, Takashi Hikage, Manabu Yamamoto, Toshio Nojima, Syunichi Futatsumori, Akiko Kohmura, and Naruto Yonemoto:<br>
+	”FDTD Analysis of Cross Polarization Characteristics for 4.4 GHz-band Radio Propagation Inside Aircraft Cabin”,<br>
+	2017 Asian Workshop on Antennas and Propagation (AWAP 2017), pp.61-62, Jun. 2017.
+	</div>
+	<br>
+	<h2><a id="1"><i class="fa fa-check-square-o"></i>査読無し国内会議論文</a></h2>
+	<time datatime="num">17.</time>
+	<div class="text">関口 徹也, 日景 隆, 山本 学, 大宮 学, 二ッ森 俊一, 森岡 和行, 河村 暁子, 米本 成人:<br>
+	"大規模FDTD解析による4.4 GHz帯WAICシステムの機外伝搬特性推定",<br>
+	令和元年度 電気・情報関係学会北海道支部連合大会, p.60, 室蘭市, 2019年11月.
+	</div>
+
+	<time datatime="num">16.</time>
+	<div class="text">Shunichi Futatsumori, Kazuyuki Morioka, Norihiko Miyazaki, Tetsuya Sekiguchi, Takashi Hikage, Toshio Nojima:<br>
+	"Electromagnetic Field Strength Evaluations at 4 GHz Wireless Avionics Intra-Communication Band Using Experimental Aircraft -- Radiation Power Measurements Assuming WAIC Transmitters --",<br>
+	International Conference on Space, Aeronautical and Navigational Electronics 2019 (ICSANE 2019), pp.?? , 2019年11月.
+	</div>
+
+	<time datatime="num">15.</time>
+	<div class="text">関口 徹也, 日景 隆, 山本 学, 野島 俊雄, 大宮 学, 二ッ森 俊一, 森岡 和行, 河村 暁子, 米本 成人:<br>
+	"大規模FDTD解析を用いた4.4GHz帯WAICシステムのための機外観測面における伝搬特性推定",<br>
+	電子情報通信学会技術研究報告, vol. 119, no. 120, AP2019-43, pp. 119-122, 2019年7月．
+	</div>
+
+	<time datatime="num">14.</time>
+	<div class="text">関口 徹也, 日景 隆, 山本 学, 大宮 学, 二ッ森 俊一, 森岡 和行, 河村 暁子, 米本 成人:<br>
+	"大規模FDTD解析を用いた 4.4GHz帯機外WAICシステム設計のための伝搬損失推定",<br>
+	2019年電子情報通信学会総合大会, p.12, 東京都, 2019年3月．
+	</div>
+
+	<time datatime="num">13.</time>
+	<div class="text">二ッ森 俊一, 宮崎 則彦, 関口 徹也, 日景 隆, 野島 俊雄:<br>
+	"4 GHz航空機内データ通信システム用周波数帯における航空機電磁界伝搬特性の基本測定",<br>
+	第56回飛行機シンポジウム講演集, 2D07, JSASS-2018-5123, 2018年11月.
+	</div>
+
+	<time datatime="num">12.</time>
+	<div class="text">Shunichi Futatsumori, Norihiko Miyazaki, Tetsuya Sekiguchi, Takashi Hikage, Toshio Nojima:<br>
+	"Evaluation of Aircraft Electromagnetic Field Propagation Characteristics at 4 GHz Wireless Avionics Intra-Communication Band -- Numerical Analysis Based on Airbus A320-200 model and Field Measurement Using Beechcraft B300 aircraft --",<br>
+	IEICE Technical Report, vol. 118, no. 287, SANE2018-83, pp. 137-140, Nov. 2018.
+	</div>
+
+	<time datatime="num">11.</time>
+	<div class="text">関口 徹也, 日景 隆, 山本 学, 大宮 学, 二ッ森 俊一, 森岡 和行, 河村 暁子, 米本 成人:<br>
+	”<a href="pdf/shibukai2018.pdf"><strong><font color=#008c9e>大規模FDTD解析を用いた航空機外におけるWAIC周波数帯伝搬特性推定</font></strong></a>”,<br>
+	平成30年度 電気・情報関係学会北海道支部連合大会, p.115, 札幌市, 2018年10月.<br>
+	<strong><font color=#c2005a>若手優秀論文発表賞（筆頭著者）</font></strong>
+	</div>
+
+	<time datatime="num">10.</time>
+	<div class="text">榊原 慶太, 関口 徹也, 日景 隆:<br>
+	”5G周波数帯における生体反応閾値評価のための電波ばく露装置開発”,<br>
+	平成30年度 電気・情報関係学会北海道支部連合大会, p.118, 札幌市, 2018年10月.
+	</div>
+
+	<time datatime="num">9.</time>
+	<div class="text">二ッ森 俊一, 宮崎 則彦, 関口 徹也, 日景 隆, 野島 俊雄:<br>
+	"航空機電波高度計と航空機内データ通信の周波数共用基礎検討-小型航空機における電波高度計の地上放射特性測定-",<br>
+	2018年電子情報通信学会ソサイエティ大会, B-2-16，p.182, 金沢市, 2018年9月.
+	</div>
+
+	<time datatime="num">8.</time>
+	<div class="text">関口 徹也, 日景 隆, 山本 学, 野島 俊雄, 二ッ森 俊一, 河村 暁子, 米本 成人:<br>
+	”大規模FDTD解析を用いた 4.4 GHz帯機外WAICシステム設計のための伝搬特性推定”,<br>
+	2018年電子情報通信学会総合大会, p.5, 東京都, 2018年3月．
+	</div>
+
+	<time datatime="num">7.</time>
+	<div class="text">関口 徹也, 日景 隆, 山本 学, 野島 俊雄, 二ッ森 俊一, 河村 暁子, 米本 成人:<br>
+	”大規模FDTD解析を用いた4.4GHz帯WAICシステムのための機内-機外電波伝搬特性推定”,<br>
+	電子情報通信学会技術研究報告, vol. 117, no. 382, AP2017-172, pp. 121-124, 2018年1月．
+	</div>
+
+	<time datatime="num">6.</time>
+	<div class="text">関口 徹也, 日景 隆, 山本 学, 野島 俊雄, 二ッ森 俊一, 河村 暁子, 米本 成人:<br>
+	"大規模FDTD解析を用いた機外WAICシステムの4.4 GHz帯電波伝搬特性推定",<br>
+	2017年電気・情報関係学会北海道支部連合大会 , p.123, 函館市, 2017年10月．
+	</div>
+
+	<time datatime="num">5.</time>
+	<div class="text">関口 徹也, 大島 功三，村本 充:<br>
+	"染色体数可変GAを用いた到来方向推定のパラメータ設定に関する一考察",<br>
+	平成28年度IEICE北海道支部学生会インターネットシンポジウム
+	</div>
+
+	<time datatime="num">4.</time>
+	<div class="text">関口 徹也, 大島 功三，村本 充:<br>
+	"染色体数可変GAを用いた到来方向推定における最適パラメータに関する一考察",<br>
+	第22回高専シンポジウム in Mie，P204，Jan．2017．
+	</div>
+
+	<time datatime="num">3.</time>
+	<div class="text">関口 徹也, 大島 功三，村本 充:<br>
+	"染色体数可変GAを用いた到来方向推定における染色体数可変手法に関する一考察",<br>
+	平成28年度電気・情報関係学会北海道支部連合大会，91，Nov．2016．
+	</div>
+
+	<time datatime="num">2.</time>
+	<div class="text">関口 徹也, 大島 功三，村本 充:<br>
+	"染色体数可変GAを用いた到来方向推定の精度改善に向けた一検討",<br>
+	平成28年度電子情報通信学会ソサイエティ大会，B-1-148，Sep．2016．
+	</div>
+
+	<time datatime="num">1.</time>
+	<div class="text">関口 徹也, 大島 功三，村本 充:<br>
+	"染色体数可変GAを用いた到来方向推定に関する研究",<br>
+	平成27年度電気・情報関係学会北海道支部連合大会，97，Nov．2015．
+	</div>
+
+	</article>
+	</div>
+</div>
+
+<div class="box5">
+<div class="box5-inner">
+	<div class="copyright">
+	<p>Copyright &copy; Tetsuya SEKIGUCHI, Hokkaido University</p>
+	</div>
+</div>
+</div>
+
+</body>
+</html>

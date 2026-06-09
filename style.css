@@ -1,0 +1,953 @@
+
+@charset "UTF-8";
+
+body	{margin: 0; font-family: 'メイリオ', 'Hiragino Kaku Gothic Pro', sans-serif}
+
+
+/* トップページのNEWアイコン */
+.newicon {
+	background: #F00;	/*背景色*/
+	color: #FFF;		/*文字色*/
+	font-size: 70%;		/*文字サイズ*/
+	line-height: 2.0;
+	padding: 2px 5px;
+	border-radius: 2px;
+	margin: 0px 5px;
+	vertical-align: text-top;
+}
+
+a {
+	text-decoration: none;
+  }
+ 
+  
+/* サイト名 */
+.site h1 a  	{color: #000000;
+				text-decoration: none}
+
+.site h1 		{margin: 0;
+				font-size: 25px}
+
+.site h2 a  	{color: #000000;
+				text-decoration: none}
+
+.site h2 		{margin: 0;
+				font-size: 15px}
+				
+.site h3 a  	{color: #000000;
+				text-decoration: none}
+
+.site h3		{margin: 0;
+				font-size: 10px}
+
+.site img 		{border: none}
+
+/* ヘッダー画像 */
+.toping 	{max-width: 100%;
+			height: auto;
+			vertical-align: bottom;}
+
+.slider		{max-width: 100%;
+			height: auto;
+			width: 1140px;
+			height: 400px}
+
+*:focus 	{outline: none}
+
+/* キャッチコピー */
+.catch 		{margin: 0;
+			padding: 15px;
+			background-color: rgba(255,255,255,0.7);
+			font-size: 28px}
+
+/* ヘッダー画像にキャッチコピーを重ねる */
+.top 		{position: relative;}
+
+.catch		{position: absolute;
+			bottom: 7%;
+			left: 3%}
+
+/* アルバムのサムネイル画像にテキストを重ねる */
+
+.newalbum ul 	{margin: 0;
+			padding: 0;
+			list-style: none}
+
+.newalbum1 ul 	{margin: 0;
+			padding: 0;
+			list-style: none}
+
+/* アルバムのサムネイル画像にテキストを重ねる */
+
+.album ul 	{margin: 0;
+			padding: 0;
+			list-style: none}
+
+.album1 ul 	{margin: 0;
+			padding: 0;
+			list-style: none}
+
+.album2 ul 	{margin: 0;
+			padding: 0;
+			list-style: none}
+
+.album3 ul 	{margin: 0;
+			padding: 0;
+			list-style: none}
+
+.album4 ul 	{margin: 0;
+			padding: 0;
+			list-style: none}
+									
+.album1 li a {display: block;
+			margin-bottom: 10px;
+			padding: 0;
+			color: #000000;
+			font-size: 14px;
+			text-decoration: none}
+
+.album2 li a {display: block;
+			margin-bottom: 10px;
+			padding: 0;
+			color: #000000;
+			font-size: 14px;
+			text-decoration: none}
+
+.album3 li a {display: block;
+			margin-bottom: 10px;
+			padding: 0;
+			color: #000000;
+			font-size: 14px;
+			text-decoration: none}
+
+.album4 li a {display: block;
+			margin-bottom: 10px;
+			padding: 0;
+			color: #000000;
+			font-size: 14px;
+			text-decoration: none}
+
+.album1 li a:hover {background-color: #eeeeee;
+					opacity: 0.8}
+
+.album2 li a:hover {background-color: #eeeeee;
+					opacity: 0.8}
+
+.album3 li a:hover {background-color: #eeeeee;
+					opacity: 0.8}
+
+.album4 li a:hover {background-color: #eeeeee;
+					opacity: 0.8}
+
+.album1, .album2, .album3, .album4 h1 	{margin-top: 0;
+			margin-bottom: 10px
+			border-bottom: dotted 2px #dddddd;
+			color: #666666;
+			font-size: 18px}
+
+.album1 img {width: 100%;
+			height: auto;
+			border: none;
+			vertical-align: bottom}
+
+.album2 img {width: 100%;
+			height: auto;
+			border: none;
+			vertical-align: bottom}
+
+.album3 img {width: 100%;
+			height: auto;
+			border: none;
+			vertical-align: bottom}
+
+.album4 img {width: 100%;
+			height: auto;
+			border: none;
+			vertical-align: bottom}
+
+.album1 .text, .album2 .text, .album3 .text, .album4 .text
+			{padding: 5px 10px;
+			background-color: rgba(0,0,0,0.5);
+			color: #ffffff}
+
+/* アルバムのサムネイル画像にテキストを重ねる */
+.album1, .album2, .album3, .album4, a 	{position: relative}
+
+.album1 .text, .album2 .text, .album3 .text, .album4 .text
+				{position: absolute;
+				bottom: 0;
+				left: 0;
+				width: 100%;
+				-moz-box-sizing: border-box;
+				-webkit-box-sizing: border-box;
+				box-sizing: border-box}
+
+/* 概要 */
+.gaiyou a 		{display: block;
+				background-color: #222222;
+				color: #ffffff;
+				text-align: center;
+				text-decoration: none}
+
+.gaiyou a:hover 	{opacity: 0.8}
+
+.gaiyou i 		{display: block;
+				padding-top: 40px;
+				padding-bottom: 40px;
+				font-size: 38px}
+
+.gaiyou .fa-heartbeat	{background-color: #bfbd13}
+
+.gaiyou .fa-database	{background-color: #859f46}
+
+.gaiyou .fa-rss			{background-color: #c58839}
+
+.gaiyou h1 		{margin-top: 0;
+				margin-bottom: 0;
+				padding-top: 5px;
+				padding-bottom: 5px;
+				font-size: 20px;
+				font-weight: normal}
+
+.gaiyou p 		{margin-top: 0;
+				margin-bottom: 0;
+				padding-top: 15px;
+				padding-bottom: 15px;
+				background-color: #524e3c;
+				font-size: 12px}
+
+/* 研究活動ニュース */
+.news 		{padding: 20px;
+			border: solid 5px #dddddd}
+
+.news h1 	{margin-top: 0;
+			margin-bottom: 5px;
+			font-size: 18px;
+			color: #666666;}
+
+.news ul 	{margin: 0;
+			padding: 0;
+			list-style: none;}
+
+.news li a 	{display: block;
+			padding: 5px;
+			border-bottom: dotted 2px #dddddd;
+			color: #000000;
+			font-size: 14px;
+			text-decoration: none;}
+
+.news li a:hover 	{background-color: #eeeeee;}
+
+/*hoverしないもの_追加ozaki*/
+.news a.nhover:hover {background-color: transparent;}
+
+.news time 	{color: #888888;
+			font-weight: bold}
+
+.news a:after 	{content: "";
+				display: block;
+				clear: both}
+
+.news time 		{float: left;
+				width: 107px}
+
+.news .text 	{float: none;
+				width: auto;
+				margin-left: 107px}
+
+/*What's new_ito*/
+.example {
+	padding: 20px;
+	border: solid 5px #dddddd;
+	height: 270px;
+	/*縦方向のみスクロール*/
+	overflow-y: scroll;
+}
+
+.example li a 	{display: block;
+			padding: 5px;
+			border-bottom: dotted 2px #dddddd;
+			color: #000000;
+			font-size: 14px;
+			text-decoration: none;}
+
+.example h1 	{margin-top: 0;   
+			margin-bottom: 5px;
+			font-size: 18px;
+			color: #666666;}
+
+.example ul 	{margin: 0;
+			padding: 0;
+			list-style: none;}
+
+.example a:after  {content: "";
+				display: block;
+				clear: both}
+
+.example time 	{color: #888888;
+			font-weight: bold;
+			float: left;
+			width: 107px}
+
+.example li a:hover 	{background-color: #dddddd;}
+
+/*hoverしないもの_追加ozaki*/
+.example a.nhover:hover {background-color: transparent;}
+
+.example .text 	{float: none;
+				width: auto;
+				margin-left: 107px}
+
+/*最新のアルバム_ito*/
+.example2 {
+	padding: 20px;
+		border: solid 5px #dddddd;
+		height: 270px;
+		overflow:auto;
+}
+
+.example2 ul 	{margin: 0;
+			padding: 0;
+			list-style: none}
+
+.example2 li a {display: block;
+			margin-bottom: 10px;
+			padding: 0;
+			color: #000000;
+			font-size: 14px;
+			text-decoration: none}
+
+.example2 li a:hover {background-color: #eeeeee;
+					opacity: 0.8}
+
+.example2 h1 	{margin-top: 0;   
+			margin-bottom: 5px;
+			font-size: 18px;
+			color: #666666;}
+
+/*写真の幅を変化させる
+.example2 img {
+			width: auto;
+			height: auto;
+			width: 100%;
+			height: 80%;
+		
+			border: none;
+			vertical-align: bottom}*/
+
+.example2 .text
+			{padding: 5px 10px;
+			background-color: rgba(0,0,0,0.5);
+			color: #ffffff}
+
+/* アルバムのサムネイル画像にテキストを重ねる */
+.example2 a 	{position: relative}
+
+.example2 .text
+				{position: absolute;
+				bottom: 0;
+				left: 0;
+				width: 100%;
+				-moz-box-sizing: border-box;
+				-webkit-box-sizing: border-box;
+				box-sizing: border-box}
+
+/* 記事 */
+.kiji h1 	{margin-top: 0;
+			margin-bottom: 20px;
+			padding-left: 20px;
+			border-left: solid 20px #005a70;
+			font-size: 28px;
+			font-weight: normal}
+
+.kiji h2 	{margin-top: 20px;
+			margin-bottom: 20px;
+			border-bottom: solid 1px #dddddd;
+			font-size: 20px;
+			font-weight: normal}
+
+.kiji h2 i 	{margin-right: 7px;
+			color: #888888}
+
+.kiji ul 	{margin: 0;
+			padding: 0;
+			list-style: none}
+
+.kiji p a	{display: block;
+			padding: 5px;
+			color: #000000;
+			font-size: 16px;
+			text-decoration: none;
+			max-width: 900px;
+			margin-top: 0;
+			margin-bottom: 20px}
+
+.kiji p a:hover 	{background-color: #eeeeee}
+
+.kiji p		{max-width: 900px;
+			margin-top: 0;
+			margin-bottom: 20px}
+
+.kiji div	{max-width: 900px;
+			margin-top: 0;
+			margin-bottom: 20px}
+
+.kiji .lead 	{max-width: 100%;
+				font-size: 20px;
+				color: #666666}
+
+.kijiimg 	{max-width: 100%;
+			height: auto;
+			margin-bottom: 20px}
+
+.kiji time 	{color: #888888;
+			font-weight: bold;
+			float: left;
+			width: 27px;
+			text-align: right}
+
+.kiji .text 	{float: none;
+				width: auto;
+				margin-left: 37px}
+
+/* イメージ */
+.albumimg 	{max-width: 100%;
+			height: auto;
+			margin-bottom: 0px}
+
+
+.albumingg  {max-width: 100%;
+			margin: 0;
+			padding: 0}
+
+/* アルバム */
+.imageimg 	{max-width: 100%;
+			height: auto;
+			margin-bottom: 0px}
+
+/* パンくずリスト */
+.bread 		{margin-bottom: 20px}
+
+.bread ol 	{margin: 0;
+			padding: 0;
+			list-style: none}
+
+.bread li a 	{display: inline-block;
+				padding: 0;
+				color: #000000;
+				font-size: 14px;
+				text-decoration: none}
+
+.bread li a:hover 	{background-color: #eeeeee}
+
+.bread ol:after 	{content: "";
+					display: block;
+					clear: both}
+
+.bread li 	{float: left;
+			width: auto}
+
+.bread li:after 	{content: '\003e';
+					margin-left: 10px;
+					margin-right: 10px;
+					color: #888888}
+
+/* サイドメニュー */
+.sidemenu 		{border: solid 6px #dddddd}
+
+.sidemenu h1	{margin: 0;
+				padding: 10px;
+				font-size: 16px;
+				font-weight: normal}
+
+.sidemenu h1 i 	{margin-right: 5px;
+				color: #8abc60;
+				font-size: larger}
+
+.sidemenu ul 	{margin: 0;
+				padding: 0;
+				list-style: none}
+
+.sidemenu li a 	{display: block;
+				padding: 10px;
+				border-top: solid 1px #dddddd;
+				color: #000000;
+				font-size: 14px;
+				text-decoration: none}
+
+.sidemenu li a:hover 	{background-color: #eeeeee}
+
+/* コピーライト */
+.copyright p 	{margin: 0;
+				color: #666666;
+				font-size: 14px}
+
+/* BOXAの下に罫線を挿入 （コンテンツページのみ） */
+.contents .boxA 	{border-bottom: solid 1px #dddddd}
+
+/* BOX5をバーの形にする */
+.box5 		{padding-top: 15px;
+			padding-bottom: 15px;
+			background-color: #dddddd}
+
+/* ボックスの左右 */
+.boxA, .box4, .box5, .box6, .box7, .box1-2
+			{padding-left: 15px;
+			padding-right: 15px}
+
+/* ボックスの上下 */
+.boxA 		{padding-top: 20px;
+			padding-bottom: 10px}
+
+.box1-2 	{padding-top: 10px;
+			padding-bottom: 10px}
+
+.box4 		{padding-top: 10px;
+			padding-bottom: 20px}
+
+.box6 		{padding-top: 20px}
+
+.box6-1, .box6-2, .box6-3
+			{padding-bottom: 10px}
+
+.box7 		{padding-top: 25px;
+			padding-bottom: 25px}
+
+.album 		{padding-top: 0px}
+
+.album1, .album2, .album3, .album4
+			{padding-bottom: 10px}
+
+.newalbum 		{padding-top: 10px}
+
+.newalbum1		{padding-bottom: 10px}
+
+/* ########### 799px以下 ########### */
+@media (max-width: 799px) {
+
+/* トグルボタン */
+#menubtn 	{padding: 6px 12px;
+			border: solid 1px #aaaaaa;
+			border-radius: 5px;
+			background-color: #ffffff;
+			position: absolute;
+			top: 20px;
+			right: 15px;
+			cursor: pointer}
+
+#menubtn:hover 	{background-color: #dddddd}
+
+#menubtn:focus 	{outline: none}
+
+#menubtn i 	{color: #888888;
+			font-size: 18px}
+
+#menubtn span 	{display: inline-block;
+				text-indent: -9999px}
+
+/* ナビゲーションメニュー（縦並び） */
+#menu 		{display: none}
+
+.menu ul 	{margin: 0;
+			padding: 0;
+			list-style: none}
+
+.menu li a 	{display: block;
+			padding: 5px;
+			color: #000000;
+			font-size: 14px;
+			text-decoration: none}
+
+.menu li a:hover {background-color: #eeeeee}
+
+/* ナビゲーションメニュー（2段縦並び）　*/
+.boxA:after 	{content: "";
+				display: block;
+				clear: both}
+
+.box2-1, .box2-2
+			{float: left;
+			width: 50%}
+
+/* ヘッダー画像 */
+.toping 	{max-width: 100%;
+			height: auto;
+			vertical-align: bottom;}
+
+.slider		{max-width: 100%;
+			height: auto;
+			width: 1140px;
+			height: 200px}
+
+/* キャッチコピー */
+.catch 		{margin: 0;
+			padding: 8px;
+			background-color: rgba(255,255,255,0.7);
+			font-size: 12px}
+
+/* ヘッダー画像にキャッチコピーを重ねる */
+.top 		{position: relative;}
+
+.catch		{position: absolute;
+			bottom: 7%;
+			left: 3%}
+
+/* BOX1-1とBOX1-2を横に並べる設定 */
+.box1:after		{content: "";
+					display: block;
+					clear: both}
+
+.box1-1				{float: left;
+					width: auto}
+
+.box1-2				{float: left;
+					width: auto}
+
+
+}
+
+/* ########### 599px以下 ########### */
+@media (max-width: 599px) {
+/* サイト名 */
+.site h1 		{margin: 0;
+				font-size: 20px}
+
+.site h2 		{margin: 0;
+				font-size: 10px}
+
+.site img 		{border: none;
+				width: 60;
+				height: 60}
+
+
+
+/* ナビゲーション */
+.menu li a 	{padding: 5px 5px;
+			font-size: 10px}
+
+/* ヘッダー画像 */
+.slider		{max-width: 100%;
+			height: auto;
+			width: 1140px;
+			height: 150px}
+
+
+/* 記事 */
+.kiji h1 	{font-size: 26px}
+
+.kiji h2 	{font-size: 20px}
+
+.kiji .lead 	{font-size: 16px}
+
+/* BOX1-1とBOX1-2を横に並べる設定 */
+.box1:after		{content: "";
+					display: block;
+					clear: both}
+
+.box1-1				{float: left;
+					width: auto}
+
+.box1-2				{float: left;
+					width: auto}
+
+}
+
+
+
+/* ########### 449px以下 ########### */
+@media (max-width: 449px) {
+/* サイト名 */
+.site h1 		{margin: 0;
+				font-size: 12px}
+
+.site h2 		{margin: 0;
+				font-size: 10px;
+				width: 150px;
+				word-wrap: break-word}
+
+.site img 		{border: none;
+				width: 60;
+				height: 60}
+
+/* ナビゲーション */
+.menu li a 	{padding: 5px 5px;
+			font-size: 10px}
+
+/* ヘッダー画像 */
+.slider		{max-width: 100%;
+			height: auto;
+			width: 1140px;
+			height: 100px}
+
+
+/* 記事 */
+.kiji h1 	{font-size: 26px}
+
+.kiji h2 	{font-size: 20px}
+
+.kiji .lead 	{font-size: 16px}
+
+/* BOX1-1とBOX1-2を横に並べる設定 */
+.box1:after		{content: "";
+					display: block;
+					clear: both}
+
+.box1-1				{float: left;
+					width: auto}
+
+.box1-2				{float: left;
+					width: auto}
+}
+
+/* ########### 329px以下 ########### */
+@media (max-width: 329px) {
+/* サイト名 */
+.site img 		{border: none;
+				width: 0;
+				height: 0}
+
+
+}
+
+/* ########### 800px以上 ########### */
+@media (min-width: 800px) {
+
+/* トグルボタン */
+#menubtn 	{display: none}
+
+/* ナビゲーション */
+#menu 	{display: block !important}
+
+.menu ul 		{margin: 0;
+				padding: 0;
+				list-style: none}
+
+.menu li a 		{display: block;
+				padding: 18px 15px;
+				color: #000000;
+				font-size: 14px;
+				text-decoration: none}
+
+.menu li a:hover 	{background-color: #eeeeee}
+
+.menu ul:after 		{content: "";
+					display: block;
+					clear: both}
+
+.menu li 		{float: left;
+				width: auto}
+
+/* ヘッダー画像 */
+.toping 	{max-width: 100%;
+			height: auto;
+			vertical-align: bottom;}
+
+.slider		{max-width: 100%;
+			height: auto;
+			width: 1140px;
+			height: 300px}
+
+/* キャッチコピー */
+.catch 		{margin: 0;
+			padding: 10px;
+			background-color: rgba(255,255,255,0.7);
+			font-size: 18px}
+
+/* ヘッダー画像にキャッチコピーを重ねる */
+.top 		{position: relative;}
+
+.catch		{position: absolute;
+			bottom: 7%;
+			left: 3%}
+
+/* BOX1-1とBOX1-2を横に並べる設定 */
+.box1:after		{content: "";
+					display: block;
+					clear: both}
+
+.box1-1				{float: left;
+					width: auto}
+
+.box1-2				{float: left;
+					width: auto}
+
+/*box4-1とbox4-2を横に並べる_ito*/
+.box4:after 	{content: "";
+				display: block;
+				clear: both}
+
+.box4-1			{float: left;
+				width: 66%;
+				margin-right: 2%}
+
+.box4-2			{float: left;
+				width: 32%}					
+
+/* BOX6-1,BOX6-2,BOX6-3を横に並べる設定 */
+.box6:after 	{content: "";
+				display: block;
+				clear: both}
+
+.box6-1 		{float: left;
+				width: 32%;
+				margin-right: 2%}
+
+.box6-2 		{float: left;
+				width: 32%;
+				margin-right: 2%}
+
+.box6-3			{float: left;
+				width: 32%}
+
+/* album1,album2,album3,album4を横に並べる設定 */
+.album:after 	{content: "";
+				display: block;
+				clear: both}
+
+.album4 		{float: left;
+				width: 23.5%;
+				margin-right: 2%}
+
+.album3 		{float: left;
+				width: 23.5%;
+				margin-right: 2%}
+
+.album2 		{float: left;
+				width: 23.5%;
+				margin-right: 2%}
+
+.album1			{float: left;
+				width: 23.5%}
+
+/* newalbum1をnewalbumに入れる設定 */
+.newalbum:after 	{content: "";
+				display: block;
+				clear: both}
+
+.newalbum1 		{float: left;
+				width: 100%;
+				margin-right: 0%}
+
+/* BOX7-1,BOX7-2を横に並べる設定 */
+.box7:after		{content: "";
+				display: block;
+				clear: both}
+
+.box7-1 		{float: left;
+				width: 50%;
+				padding-right: 50px;
+				-moz-box-sizing: border-box;
+				-webkit-box-sizing: border-box;
+				box-sizing: border-box}
+
+.box7-2 		{float: right;
+				width: 50%;
+				padding-left: 50px;
+				-moz-box-sizing: border-box;
+				-webkit-box-sizing: border-box;
+				box-sizing: border-box}
+
+}
+
+/* ########### 1190px以上 ########### */
+@media (min-width: 1190px) {
+
+/* ヘッダー画像 */
+.toping 	{max-width: 100%;
+			height: auto;
+			vertical-align: bottom;}
+
+.slider		{max-width: 100%;
+			height: auto;
+			width: 1140px;
+			height: 400px}
+
+/* キャッチコピー */
+.catch 		{margin: 0;
+			padding: 15px;
+			background-color: rgba(255,255,255,0.7);
+			font-size: 28px}
+
+/* ヘッダー画像にキャッチコピーを重ねる */
+.top 		{position: relative;}
+
+.catch		{position: absolute;
+			bottom: 7%;
+			left: 3%}
+
+/* BOX1-1,BOX1-2,BOX2を横に並べる設定 */
+.boxA:after		{content: "";
+				display: block;
+				clear: both}
+
+.box1			{float: left;
+				width: auto}
+
+.box2			{float: right;
+				width: auto}
+
+/* 全体の横幅を固定 */
+.box3, .box4,.boxA-inner, .box5-inner, .box6, .box7
+				{width: 1140px;
+				margin-left: auto;
+				margin-right: auto}
+
+/* BOXAの下に罫線を挿入 */
+.boxA 			{margin-bottom: 20px;
+				border-bottom: solid 1px #dddddd}
+}
+
+.Q:first-letter {
+font-size: 2em;
+color: #006699;
+}
+.Q {
+color: #555555;
+border-bottom: dashed 2px #6594e0;
+}
+
+
+
+.A:first-letter {
+font-size: 2em;
+color: #993300;
+
+}
+.A {
+
+color: black;
+}
+.Z {
+position: relative;/*相対位置*/
+padding-left: 1.2em;/*アイコン分のスペース*/
+line-height: 1.4;/*行高*/
+color: #555555;/*文字色*/
+}
+
+.Z:before{ font-family: "FontAwesome";/*忘れずに*/
+content: "\f1b0";/*アイコンのユニコード*/
+position: absolute;/*絶対位置*/
+font-size: 1em;/*サイズ*/
+left: 0;/*アイコンの位置*/
+top: 0;/*アイコンの位置*/
+color: #880000; /*アイコン色*/
+}
+
+/*ggmap_追加sato_画面サイズに合わせてマップのサイズ変更*/
+.ggmap {
+position: relative;
+padding-bottom: 56.25%;
+padding-top: 30px;
+height: 0;
+overflow: hidden;
+}
+ 
+.ggmap iframe,
+.ggmap object,
+.ggmap embed {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+}
